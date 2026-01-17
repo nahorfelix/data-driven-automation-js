@@ -1,0 +1,5 @@
+[
+  { "username": "standard_user", "expected": "inventory" },
+  { "username": "locked_out_user", "expected": "error" },
+  { "username": "problem_user", "expected": "inventory" }
+]
